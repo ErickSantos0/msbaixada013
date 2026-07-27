@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">MS Baixada 013</title>
+<rect width="256" height="256" rx="58" fill="#0d0f13"/>
+<path d="M38 166V81h31l28 45 28-45h31v85h-29v-43l-30 45-30-45v43H38z" fill="#fff"/>
+<path d="M163 91c0-12 10-22 22-22h33v25h-27v11h20c13 0 23 10 23 23v16c0 13-10 23-23 23h-48v-25h42v-12h-19c-13 0-23-10-23-23V91z" fill="#e31f2f"/>
+<rect x="38" y="187" width="180" height="10" rx="5" fill="#e31f2f"/>
+</svg>

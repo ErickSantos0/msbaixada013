@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" role="img" aria-labelledby="title desc">
+<title id="title">Veículo em destaque</title>
+<desc id="desc">Ilustração automotiva usada na apresentação do site MS Baixada 013.</desc>
+<defs>
+  <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#20242c"/>
+    <stop offset=".55" stop-color="#111318"/>
+    <stop offset="1" stop-color="#07080a"/>
+  </linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ff3948"/>
+    <stop offset="1" stop-color="#8e0e18"/>
+  </linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d9f2ff" stop-opacity=".82"/>
+    <stop offset="1" stop-color="#263747" stop-opacity=".95"/>
+  </linearGradient>
+  <radialGradient id="glow">
+    <stop offset="0" stop-color="#e31f2f" stop-opacity=".50"/>
+    <stop offset="1" stop-color="#e31f2f" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+</defs>
+<rect width="1000" height="720" rx="46" fill="url(#heroBg)"/>
+<circle cx="760" cy="205" r="300" fill="url(#glow)"/>
+<path d="M0 610C220 520 390 544 594 602c179 51 300 51 406 12v106H0z" fill="#e31f2f" opacity=".10"/>
+<ellipse cx="535" cy="566" rx="360" ry="54" fill="#000" opacity=".58" filter="url(#blur)"/>
+<g transform="translate(42 103)">
+  <path d="M128 357c26-76 70-136 137-178 56-35 116-49 211-49h120c71 0 111 14 160 53l87 71c46 11 76 29 96 59 17 25 23 54 19 89l-11 77H823c-8-70-55-116-123-116-67 0-114 46-122 116H339c-8-70-55-116-123-116-67 0-114 46-122 116H32l-12-69c-6-40 11-74 47-95l61-38z" fill="url(#red)"/>
+  <path d="M288 193c45-25 91-34 174-34h126c52 0 83 10 120 40l67 54H217c18-25 42-45 71-60z" fill="url(#glass)"/>
+  <path d="M464 159v94M603 160l52 93" stroke="#12161b" stroke-width="13" opacity=".72"/>
+  <path d="M143 337h670" stroke="#fff" stroke-opacity=".2" stroke-width="5"/>
+  <path d="M65 374h78M831 350h80" stroke="#fff4bd" stroke-width="16" stroke-linecap="round"/>
+  <g>
+    <circle cx="216" cy="476" r="82" fill="#07080a"/>
+    <circle cx="216" cy="476" r="52" fill="#4d535e"/>
+    <circle cx="216" cy="476" r="17" fill="#d4d7dc"/>
+    <path d="M216 427v98M167 476h98M181 441l70 70M251 441l-70 70" stroke="#b9bec7" stroke-width="7"/>
+  </g>
+  <g>
+    <circle cx="700" cy="476" r="82" fill="#07080a"/>
+    <circle cx="700" cy="476" r="52" fill="#4d535e"/>
+    <circle cx="700" cy="476" r="17" fill="#d4d7dc"/>
+    <path d="M700 427v98M651 476h98M665 441l70 70M735 441l-70 70" stroke="#b9bec7" stroke-width="7"/>
+  </g>
+</g>
+<g transform="translate(50 50)">
+  <rect width="246" height="50" rx="25" fill="#08090b" fill-opacity=".62" stroke="#fff" stroke-opacity=".12"/>
+  <circle cx="28" cy="25" r="8" fill="#e31f2f"/>
+  <text x="49" y="33" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="1.2">MS BAIXADA 013</text>
+</g>
+<text x="50" y="660" fill="#fff" fill-opacity=".58" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2">APRESENTAÇÃO VISUAL DO SITE</text>
+</svg>

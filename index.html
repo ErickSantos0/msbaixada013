@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="Catálogo de veículos da MS Baixada 013, com atendimento direto na Baixada Santista e região."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="MS Baixada 013 | Veículos na Baixada" />
+    <meta
+      property="og:description"
+      content="Veja os veículos disponíveis e fale diretamente com a MS Baixada 013."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>MS Baixada 013 | Veículos na Baixada</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#estoque">Ir direto para o estoque</a>
+
+    <div class="demo-banner" id="demoBanner" role="status">
+      <div class="container demo-banner__inner">
+        <strong>Versão demonstrativa:</strong>
+        <span>veículos, preços e fotos devem ser substituídos pelo estoque real.</span>
+        <button type="button" class="demo-banner__close" id="closeDemoBanner" aria-label="Fechar aviso">
+          ×
+        </button>
+      </div>
+    </div>
+
+    <header class="site-header" id="topo">
+      <div class="container header__inner">
+        <a class="brand" href="#topo" aria-label="MS Baixada 013 - início">
+          <img src="assets/logo.svg" alt="" width="46" height="46" />
+          <span class="brand__text">
+            <strong data-business-name>MS Baixada 013</strong>
+            <small data-location>Baixada Santista - SP</small>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mainNav"
+          aria-label="Abrir menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+          <a href="#estoque">Comprar</a>
+          <a href="#simulador">Financiar</a>
+          <a href="#como-funciona">Vender</a>
+          <a href="#contato">Contato</a>
+          <a
+            class="button button--small button--outline"
+            data-instagram-link
+            href="https://www.instagram.com/ms.baixada013/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <div class="eyebrow">
+              <span class="eyebrow__dot"></span>
+              Compra, venda e financiamento na Baixada
+            </div>
+            <h1 id="heroTitle">Encontre o carro ideal para sua rotina</h1>
+            <p class="hero__lead">
+              Veja ofertas, filtre o estoque da <strong data-business-name>MS Baixada 013</strong>
+              e simule uma condição de pagamento antes de chamar o atendimento.
+            </p>
+          </div>
+
+          <div class="hero-search" aria-label="Busca principal">
+            <div class="hero-search__tabs" role="tablist" aria-label="Tipo de busca">
+              <a class="is-active" href="#estoque" role="tab" aria-selected="true">Comprar carro</a>
+              <button type="button" role="tab" data-general-contact>Vender meu carro</button>
+              <a href="#simulador" role="tab">Simular pagamento</a>
+            </div>
+
+            <label class="hero-search__field" for="searchInput">
+              <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+              <span>Digite marca, modelo ou versão</span>
+            </label>
+
+            <div class="hero-search__actions">
+              <a class="button button--primary" href="#estoque">
+                Conferir ofertas
+                <svg aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+              </a>
+              <a class="button button--outline" href="#simulador">
+                Simular parcela
+              </a>
+            </div>
+
+            <div class="hero-search__suggestions" aria-label="Buscas rápidas">
+              <span>Buscas rápidas:</span>
+              <a href="#estoque">SUV até R$ 120 mil</a>
+              <a href="#estoque">Automático</a>
+              <a href="#estoque">Hatch econômico</a>
+            </div>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <img src="assets/hero-real-cars.jpg" alt="" width="1000" height="720" />
+          </div>
+        </div>
+      </section>
+
+      <section class="brand-strip" aria-label="Soluções automotivas">
+        <div class="container brand-strip__grid">
+          <a href="#estoque">
+            <span><svg aria-hidden="true"><use href="#icon-car"></use></svg></span>
+            <strong>Comprar veículo</strong>
+            <small>Ofertas com detalhes, fotos e contato rápido</small>
+          </a>
+          <button type="button" data-general-contact>
+            <span><svg aria-hidden="true"><use href="#icon-message"></use></svg></span>
+            <strong>Vender ou trocar</strong>
+            <small>Envie os dados iniciais para avaliação</small>
+          </button>
+          <a href="#simulador">
+            <span><svg aria-hidden="true"><use href="#icon-calendar"></use></svg></span>
+            <strong>Simular pagamento</strong>
+            <small>Entrada, prazo, taxa e parcela estimada</small>
+          </a>
+        </div>
+      </section>
+
+      <section class="section inventory" id="estoque" aria-labelledby="inventoryTitle">
+        <div class="container">
+          <div class="section-heading section-heading--split">
+            <div>
+              <span class="section-kicker">Catálogo</span>
+              <h2 id="inventoryTitle">Veículos em destaque</h2>
+              <p>Use os filtros para encontrar uma opção compatível com sua busca.</p>
+            </div>
+            <div class="inventory-count" aria-live="polite">
+              <strong id="vehicleCount">0</strong>
+              <span id="vehicleCountLabel">veículos encontrados</span>
+            </div>
+          </div>
+
+          <div class="filters" aria-label="Filtros do estoque">
+            <label class="field field--search">
+              <span>Buscar</span>
+              <span class="field__control">
+                <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+                <input
+                  id="searchInput"
+                  type="search"
+                  placeholder="Marca, modelo ou versão"
+                  autocomplete="off"
+                />
+              </span>
+            </label>
+
+            <label class="field">
+              <span>Marca</span>
+              <select id="brandFilter">
+                <option value="">Todas as marcas</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Preço máximo</span>
+              <select id="priceFilter">
+                <option value="">Qualquer valor</option>
+                <option value="70000">Até R$ 70 mil</option>
+                <option value="90000">Até R$ 90 mil</option>
+                <option value="110000">Até R$ 110 mil</option>
+                <option value="130000">Até R$ 130 mil</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Ordenar</span>
+              <select id="sortFilter">
+                <option value="featured">Destaques primeiro</option>
+                <option value="price-asc">Menor preço</option>
+                <option value="price-desc">Maior preço</option>
+                <option value="year-desc">Mais novos</option>
+                <option value="mileage-asc">Menor quilometragem</option>
+              </select>
+            </label>
+
+            <button class="button button--filter-reset" id="clearFilters" type="button">
+              Limpar filtros
+            </button>
+          </div>
+
+          <div class="vehicle-grid" id="vehicleGrid" aria-live="polite"></div>
+
+          <div class="empty-state" id="emptyState" hidden>
+            <svg aria-hidden="true"><use href="#icon-car"></use></svg>
+            <h3>Nenhum veículo encontrado</h3>
+            <p>Altere os filtros ou fale diretamente para consultar outras opções.</p>
+            <button class="button button--primary" type="button" data-general-contact>
+              Consultar atendimento
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process" id="como-funciona" aria-labelledby="processTitle">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <span class="section-kicker">Jornada simples</span>
+            <h2 id="processTitle">Do Instagram ao atendimento direto</h2>
+            <p>O site reduz etapas e organiza as informações antes do primeiro contato.</p>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-card">
+              <span class="process-card__number">01</span>
+              <div class="process-card__icon">
+                <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+              </div>
+              <h3>Explore o estoque</h3>
+              <p>Pesquise por marca, modelo, preço, ano e quilometragem.</p>
+            </article>
+            <article class="process-card">
+              <span class="process-card__number">02</span>
+              <div class="process-card__icon">
+                <svg aria-hidden="true"><use href="#icon-car"></use></svg>
+              </div>
+              <h3>Veja os detalhes</h3>
+              <p>Confira os principais dados e abra uma conversa sobre o veículo escolhido.</p>
+            </article>
+            <article class="process-card">
+              <span class="process-card__number">03</span>
+              <div class="process-card__icon">
+                <svg aria-hidden="true"><use href="#icon-calendar"></use></svg>
+              </div>
+              <h3>Combine o atendimento</h3>
+              <p>Alinhe disponibilidade, visita, avaliação e condições diretamente com a equipe.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section simulator" id="simulador" aria-labelledby="simulatorTitle">
+        <div class="container simulator__grid">
+          <div class="simulator__content">
+            <span class="section-kicker">Financiamento</span>
+            <h2 id="simulatorTitle">Simulação de pagamento</h2>
+            <p>
+              Ajuste valor, entrada, prazo e taxa para ter uma ideia da parcela antes de conversar
+              com a equipe. A simulação é educativa e não representa aprovação de crédito.
+            </p>
+
+            <div class="simulator__notes">
+              <div>
+                <svg aria-hidden="true"><use href="#icon-check"></use></svg>
+                <span>Resultado instantâneo</span>
+              </div>
+              <div>
+                <svg aria-hidden="true"><use href="#icon-check"></use></svg>
+                <span>Parâmetros editáveis</span>
+              </div>
+              <div>
+                <svg aria-hidden="true"><use href="#icon-check"></use></svg>
+                <span>Sem envio de dados pessoais</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="calculator" id="financeForm">
+            <div class="calculator__header">
+              <div>
+                <span>Condição estimada</span>
+                <strong>Financiamento</strong>
+              </div>
+              <small>sem compromisso</small>
+            </div>
+
+            <div class="calculator__grid">
+              <label class="field">
+                <span>Valor do veículo</span>
+                <span class="currency-input">
+                  <span>R$</span>
+                  <input id="vehiclePrice" type="text" inputmode="numeric" value="80.000" />
+                </span>
+              </label>
+
+              <label class="field">
+                <span>Valor da entrada</span>
+                <span class="currency-input">
+                  <span>R$</span>
+                  <input id="downPayment" type="text" inputmode="numeric" value="20.000" />
+                </span>
+              </label>
+
+              <label class="field">
+                <span>Prazo</span>
+                <select id="termMonths">
+                  <option value="12">12 meses</option>
+                  <option value="24">24 meses</option>
+                  <option value="36">36 meses</option>
+                  <option value="48" selected>48 meses</option>
+                  <option value="60">60 meses</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Taxa mensal estimada</span>
+                <span class="percent-input">
+                  <input id="monthlyRate" type="number" min="0" max="10" step="0.01" value="1.69" />
+                  <span>% a.m.</span>
+                </span>
+              </label>
+            </div>
+
+            <div class="calculator__result" aria-live="polite">
+              <span>Parcela mensal estimada</span>
+              <strong id="monthlyPayment">R$ 0,00</strong>
+              <small id="financedAmount">Valor financiado: R$ 0,00</small>
+            </div>
+
+            <button class="button button--primary button--full" type="button" id="talkAboutSimulation">
+              Falar sobre esta simulação
+              <svg aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+            </button>
+            <p class="calculator__disclaimer">
+              Simulação sem IOF, tarifas, seguros e demais custos. Consulte as condições reais com a
+              instituição responsável.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section social-section" aria-labelledby="socialTitle">
+        <div class="container social-card">
+          <div class="social-card__content">
+            <span class="section-kicker">Conteúdo diário</span>
+            <h2 id="socialTitle">Acompanhe novidades no Instagram</h2>
+            <p>
+              Veja publicações, vídeos e atualizações do perfil
+              <strong>@ms.baixada013</strong>.
+            </p>
+            <a
+              class="button button--primary"
+              data-instagram-link
+              href="https://www.instagram.com/ms.baixada013/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Abrir Instagram
+              <svg aria-hidden="true"><use href="#icon-external"></use></svg>
+            </a>
+          </div>
+          <div class="social-card__phone" aria-hidden="true">
+            <div class="phone-frame">
+              <div class="phone-frame__top"></div>
+              <div class="phone-frame__profile">
+                <img src="assets/logo.svg" alt="" />
+                <div>
+                  <strong>ms.baixada013</strong>
+                  <span>Veículos • Baixada Santista</span>
+                </div>
+              </div>
+              <div class="phone-frame__post">
+                <img src="assets/car-tcross-real.jpg" alt="" />
+              </div>
+              <div class="phone-frame__actions">
+                <span>♡</span><span>○</span><span>⌁</span>
+              </div>
+              <div class="phone-frame__lines"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq" aria-labelledby="faqTitle">
+        <div class="container faq__grid">
+          <div class="section-heading">
+            <span class="section-kicker">Dúvidas frequentes</span>
+            <h2 id="faqTitle">Informações antes do contato</h2>
+            <p>
+              As respostas definitivas dependem de cada veículo e das condições negociadas pela
+              empresa.
+            </p>
+          </div>
+
+          <div class="accordion" id="faqAccordion">
+            <article class="accordion__item">
+              <button class="accordion__trigger" type="button" aria-expanded="false">
+                <span>Como confirmo se o veículo ainda está disponível?</span>
+                <span class="accordion__icon">+</span>
+              </button>
+              <div class="accordion__panel" hidden>
+                <p>
+                  Abra o veículo desejado e use o botão de interesse. A mensagem identifica o modelo
+                  para facilitar a confirmação direta com a equipe.
+                </p>
+              </div>
+            </article>
+
+            <article class="accordion__item" data-service="tradeIn">
+              <button class="accordion__trigger" type="button" aria-expanded="false">
+                <span>Posso oferecer meu veículo na negociação?</span>
+                <span class="accordion__icon">+</span>
+              </button>
+              <div class="accordion__panel" hidden>
+                <p>
+                  Use o formulário abaixo para enviar os dados iniciais. A aceitação e a avaliação
+                  dependem da análise feita pela empresa.
+                </p>
+              </div>
+            </article>
+
+            <article class="accordion__item" data-service="financingConsultation">
+              <button class="accordion__trigger" type="button" aria-expanded="false">
+                <span>O simulador garante o valor da parcela?</span>
+                <span class="accordion__icon">+</span>
+              </button>
+              <div class="accordion__panel" hidden>
+                <p>
+                  Não. Ele serve apenas como referência. Taxa, entrada, prazo, aprovação e custos
+                  adicionais devem ser confirmados na proposta real.
+                </p>
+              </div>
+            </article>
+
+            <article class="accordion__item" data-service="scheduledVisit">
+              <button class="accordion__trigger" type="button" aria-expanded="false">
+                <span>Como agendo uma visita?</span>
+                <span class="accordion__icon">+</span>
+              </button>
+              <div class="accordion__panel" hidden>
+                <p>
+                  Envie uma mensagem informando o veículo de interesse e os melhores dias e horários.
+                  A equipe confirma a disponibilidade e orienta o atendimento.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contato" aria-labelledby="contactTitle">
+        <div class="container contact__grid">
+          <div class="contact__content">
+            <span class="section-kicker">Contato</span>
+            <h2 id="contactTitle">Encontrou uma opção interessante?</h2>
+            <p>
+              Envie uma mensagem com seu nome, o veículo desejado e a melhor forma de contato.
+            </p>
+
+            <div class="contact__channels">
+              <a
+                data-instagram-link
+                href="https://www.instagram.com/ms.baixada013/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact__icon">
+                  <svg aria-hidden="true"><use href="#icon-instagram"></use></svg>
+                </span>
+                <span>
+                  <small>Instagram</small>
+                  <strong>@ms.baixada013</strong>
+                </span>
+                <svg class="contact__arrow" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+              </a>
+              <div class="contact__channel contact__channel--location">
+                <span class="contact__icon">
+                  <svg aria-hidden="true"><use href="#icon-pin"></use></svg>
+                </span>
+                <span>
+                  <small>Região de atendimento</small>
+                  <strong data-location>Baixada Santista - SP</strong>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <form class="lead-form" id="leadForm">
+            <div class="lead-form__row">
+              <label class="field">
+                <span>Seu nome</span>
+                <input id="leadName" type="text" placeholder="Como podemos chamar você?" required />
+              </label>
+              <label class="field">
+                <span>Seu telefone</span>
+                <input id="leadPhone" type="tel" placeholder="(13) 99999-9999" />
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Assunto</span>
+              <select id="leadSubject">
+                <option value="Quero informações sobre um veículo">Informações sobre um veículo</option>
+                <option value="Quero consultar o estoque">Consultar outras opções</option>
+                <option value="Quero avaliar meu veículo na negociação" data-service-option="tradeIn">
+                  Avaliar meu veículo
+                </option>
+                <option value="Quero conversar sobre financiamento" data-service-option="financingConsultation">
+                  Conversar sobre financiamento
+                </option>
+                <option value="Quero agendar uma visita" data-service-option="scheduledVisit">
+                  Agendar uma visita
+                </option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Mensagem</span>
+              <textarea
+                id="leadMessage"
+                rows="5"
+                placeholder="Conte qual veículo você procura ou informe marca, modelo, ano e orçamento."
+              ></textarea>
+            </label>
+
+            <button class="button button--primary button--full" type="submit">
+              <span id="leadSubmitLabel">Enviar mensagem</span>
+              <svg aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+            </button>
+            <p class="lead-form__privacy">
+              O formulário não armazena dados. Ele prepara a mensagem e abre o canal de atendimento.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div>
+          <a class="brand brand--footer" href="#topo">
+            <img src="assets/logo.svg" alt="" width="46" height="46" />
+            <span class="brand__text">
+              <strong data-business-name>MS Baixada 013</strong>
+              <small data-location>Baixada Santista - SP</small>
+            </span>
+          </a>
+          <p data-site-description>
+            Catálogo de veículos com atendimento direto para a Baixada Santista e região.
+          </p>
+        </div>
+        <div>
+          <strong>Navegação</strong>
+          <a href="#estoque">Estoque</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#simulador">Simulador</a>
+          <a href="#contato">Contato</a>
+        </div>
+        <div>
+          <strong>Atendimento</strong>
+          <span data-business-hours>Atendimento mediante contato</span>
+          <a
+            data-instagram-link
+            href="https://www.instagram.com/ms.baixada013/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >@ms.baixada013</a
+          >
+          <button type="button" class="footer__contact-button" data-general-contact>
+            <span data-contact-label>Falar no Instagram</span>
+          </button>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <span>© <span id="currentYear"></span> <span data-business-name>MS Baixada 013</span>.</span>
+        <span>Site responsivo para catálogo e geração de contatos.</span>
+      </div>
+    </footer>
+
+    <div class="mobile-contact-bar" aria-label="Ações rápidas">
+      <a href="#estoque">
+        <svg aria-hidden="true"><use href="#icon-car"></use></svg>
+        <span>Estoque</span>
+      </a>
+      <button type="button" data-general-contact>
+        <svg aria-hidden="true"><use href="#icon-message"></use></svg>
+        <span data-contact-label>Instagram</span>
+      </button>
+    </div>
+
+    <dialog class="vehicle-modal" id="vehicleModal" aria-labelledby="modalVehicleTitle">
+      <button class="vehicle-modal__close" id="closeVehicleModal" type="button" aria-label="Fechar detalhes">
+        ×
+      </button>
+      <div class="vehicle-modal__content" id="vehicleModalContent"></div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="icon-external" viewBox="0 0 24 24">
+        <path d="M14 5h5v5M19 5l-8 8M19 13v6H5V5h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2" />
+        <path d="m16 16 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-message" viewBox="0 0 24 24">
+        <path d="M20 11.5a8 8 0 0 1-8.5 8L5 21l1.5-5.5A8 8 0 1 1 20 11.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="icon-filter" viewBox="0 0 24 24">
+        <path d="M4 6h16M7 12h10M10 18h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24">
+        <path d="M8 3 5 5c-1.5 1.5 2 7 5 10s8.5 6.5 10 5l2-3-5-3-2 2c-2-1-6-5-7-7l2-2-2-4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="icon-pin" viewBox="0 0 24 24">
+        <path d="M12 22s7-6 7-13A7 7 0 1 0 5 9c0 7 7 13 7 13Z" fill="none" stroke="currentColor" stroke-width="2" />
+        <circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2" />
+      </symbol>
+      <symbol id="icon-car" viewBox="0 0 24 24">
+        <path d="m5 16-1-2 2-6h12l2 6-1 2M5 16h14v4h-3v-2H8v2H5v-4Zm2-4h10M8 15h.01M16 15h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2" />
+        <path d="M8 3v4M16 3v4M3 10h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="icon-instagram" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" />
+        <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+      </symbol>
+      <symbol id="icon-speedometer" viewBox="0 0 24 24">
+        <path d="M4 18a8 8 0 1 1 16 0M12 18l4-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-gear" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2" />
+        <path d="M12 2v3M12 19v3M4.9 4.9 7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-fuel" viewBox="0 0 24 24">
+        <path d="M5 21V4h9v17M4 21h12M8 8h3M14 7l3 3v8a2 2 0 0 0 4 0v-6l-2-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+    </svg>
+
+    <script src="config.js" defer></script>
+    <script src="vehicles.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>

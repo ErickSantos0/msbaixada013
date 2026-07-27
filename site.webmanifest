@@ -1,0 +1,17 @@
+{
+  "name": "MS Baixada 013",
+  "short_name": "MS 013",
+  "description": "Catálogo de veículos com atendimento direto na Baixada Santista.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0d10",
+  "theme_color": "#0b0d10",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

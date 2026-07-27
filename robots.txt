@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Depois de publicar, informe a URL real do sitemap:
+# Sitemap: https://SEU-DOMINIO.com.br/sitemap.xml

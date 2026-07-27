@@ -1,0 +1,5 @@
+preview-*.png
+cdp-overflow-check.js
+assets/model-*
+assets/car-*-real.jpg
+!assets/car-tcross-real.jpg
